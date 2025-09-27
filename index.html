@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Poesia de Aniversário</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #333;
+    }
+
+    .container {
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    .botao {
+      background: #ff6b81;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .botao:hover {
+      background: #ff4757;
+      transform: scale(1.05);
+    }
+
+    .poesia {
+      display: none;
+      margin-top: 30px;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      background: rgba(255,255,255,0.8);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💌 Uma surpresa especial 💌</h1>
+    <button class="botao" onclick="mostrarPoesia()">Clique para ler</button>
+    <div class="poesia" id="poesia">
+      <p>Hoje o tempo se curva diante de você.<br>
+      Não pelo número dos dias, mas pela intensidade rara de quem é capaz de ser luz e sombra ao mesmo tempo.</p>
+
+      <p>Você não é feito apenas de gestos belos,<br>
+      é feito também do que tenta esconder,<br>
+      das falhas que se transformam em força, do caos que revela profundidade.</p>
+
+      <p>E é justamente nisso que mora sua grandeza: na forma como existe sem pedir licença, como toca sem perceber, como desperta em quem cruza seu caminho um silêncio que só pode ser chamado de admiração.</p>
+
+      <p>Neste dia, eu não lhe desejo apenas felicidade, mas a coragem de permanecer inteiro, com suas manhãs radiantes e suas noites profundas. Porque é nessa inteireza,<br>
+      na sua verdade crua e ao mesmo tempo tão bela, que você se torna inesquecível.</p>
+
+      <p><strong>Feliz aniversário a você, que não cabe em palavra alguma, mas que, mesmo assim, transforma todas as minhas em poesia.</strong></p>
+    </div>
+  </div>
+
+  <script>
+    function mostrarPoesia() {
+      document.getElementById("poesia").style.display = "block";
+    }
+  </script>
+</body>
+</html>
